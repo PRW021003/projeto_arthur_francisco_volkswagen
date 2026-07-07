@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="heroBgTitle">
+  <title id="heroBgTitle">Ilustração de uma estrada ao entardecer com o sol se pondo no horizonte</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14213D"/>
+      <stop offset="100%" stop-color="#3A3F63"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8A33D"/>
+      <stop offset="100%" stop-color="#C1440E"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="400" cy="300" r="120" fill="url(#sun)"/>
+  <path d="M0 380 L800 380 L800 500 L0 500 Z" fill="#1B1D2A"/>
+  <path d="M340 380 L460 380 L560 500 L240 500 Z" fill="#26283A"/>
+  <path d="M397 402 L405 402 L404 426 L396 426 Z" fill="#E8A33D"/>
+  <path d="M395 452 L409 452 L411 492 L391 492 Z" fill="#E8A33D"/>
+</svg>
